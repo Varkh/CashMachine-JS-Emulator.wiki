@@ -14,3 +14,22 @@
 #### Additional
 - CardHolder
 - CashLoader
+
+### CardModule
+Module wraps logic of working with card data
+
+Proposed API
+- `readCard(cardDataModel)` - loads card model into module
+- `checkPin(pin)` - check pin, `throws PinIncorrectError()`
+- `isAuthorized()` - return true if pin was correct
+- `getBalance()` - return card balance
+- `updateBalance(sum)` - change balance
+- ...
+
+### CashModule
+Wraps logic of holding money
+
+Proposed API
+- `getCash(amount, nominal)` - return money as an list(?) of notes different nominal
+`amount` is total sum of notes
+`nominal` is value from Enum(BIG, SMALL, FREE), parameter is not required
