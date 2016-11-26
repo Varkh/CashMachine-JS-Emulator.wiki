@@ -33,3 +33,10 @@ Proposed API
 - `getCash(amount, nominal)` - return money as an list(?) of notes different nominal
 `amount` is total sum of notes
 `nominal` is value from Enum(BIG, SMALL, FREE), parameter is not required
+
+
+### Display(DisplayView)
+should have next methods
+- showText(text)
+- showInput(text)
+- showButtons(buttonsArray)
