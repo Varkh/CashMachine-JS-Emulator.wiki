@@ -11,7 +11,8 @@ Interface should have similar look to real world ATM.
 
 ###Additionally Interface should have ability:
 #### Choose card from card holder
-_TODO: Provide Mockup_
+##### MockUp
+![Card Holder MockUp](http://image.prntscr.com/image/e07fa524d48a40448dc309d00ad640b7.png)
 
 #### Upload money into ATM
 _TODO: Provide Mockup_
