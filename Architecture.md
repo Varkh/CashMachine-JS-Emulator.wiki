@@ -30,9 +30,11 @@ Proposed API
 Wraps logic of holding money
 
 Proposed API
-- `getCash(amount, nominal)` - return money as an list(?) of notes different nominal
-`amount` is total sum of notes
-`nominal` is value from Enum(BIG, SMALL, FREE), parameter is not required
+- `getCash(amount, nominal)`
+    - return money as an list(?) of notes different nominal
+    - parameter `amount` is total sum of notes
+    - parameter `nominal` is value from Enum(BIG, SMALL, FREE), parameter is not required
+    - throws `NotEnoughMoneyError`
 
 
 ### Display(DisplayView)
