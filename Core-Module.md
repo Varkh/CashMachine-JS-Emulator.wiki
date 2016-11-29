@@ -12,5 +12,5 @@ if clicked button numpad, button = button value (1,2,3 etc.)
 #####onCancelBtnClick(button)
 if clicked button Cancel
 
-#####onClearBtnClick
+#####onClearBtnClick(button)
 if clicked button Clear
