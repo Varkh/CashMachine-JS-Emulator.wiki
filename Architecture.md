@@ -40,5 +40,8 @@ Proposed API
 ### Display(DisplayView)
 should have next methods
 - showText(text)
-- showInput(text)
+- showInput(text, inputValue, hide)
+    * text - text above input
+    * inputValue - value of input
+    * hide - if `true` show inputValue with `****`
 - showButtons(buttonsArray)
