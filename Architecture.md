@@ -44,4 +44,6 @@ should have next methods
     * text - text above input
     * inputValue - value of input
     * hide - if `true` show inputValue with `****`
-- showButtons(buttonsArray)
+- showButtons(text, buttonsArray)
+    * text in the middle of screen
+    * buttonsArray - list of 8 items ["title1", "title2", ..., null, "title8"]
